@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cropsentinel",
+  "version": "1.0.0",
+  "name": "Crop Sentinel",
+  "description": "Notifies you when crops in a configurable radius are fully grown.",
+  "authors": ["arnav"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.arnav.cropsentinel.CropSentinelClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.11"
+  }
+}
